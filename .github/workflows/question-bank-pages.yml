@@ -24,10 +24,10 @@ jobs:
       - name: Install PDF text extraction
         run: sudo apt-get update && sudo apt-get install -y poppler-utils
       - name: Generate validated question banks
-        run: python3 scripts/build_question_bank.py
+        run: python3 BUAA-Course-Bank/scripts/build_question_bank.py --output BUAA-Course-Bank/docs
       - uses: actions/upload-pages-artifact@v4
         with:
-          path: docs
+          path: BUAA-Course-Bank/docs
 
   deploy:
     needs: build
