@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#01519a">
+<title>北航网课题库 · 课程检索</title>
+<link rel="icon" href="./beihang-logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="./style.css">
+<script defer src="./data/catalog.js"></script>
+<script defer src="./search.js"></script>
+<script defer src="./practice.js"></script>
+<script defer src="./app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到题库</a>
+<header class="topbar">
+  <div class="masthead">
+    <a class="brand" href="./" aria-label="北航网课题库首页"><img class="brand-logo" src="./beihang-logo.svg" alt="" width="44" height="44"><span>北航网课题库<small>BUAA COURSE BANK</small></span></a>
+    <a class="repo" href="https://github.com/Mars-yang0/BUAA-OnlineCourses_Answers" target="_blank" rel="noopener">GitHub 仓库 <span aria-hidden="true">↗</span></a>
+  </div>
+</header>
+<main id="main" class="shell">
+  <section class="hero" aria-labelledby="title">
+    <div class="hero-copy"><h1 id="title">课程题库检索</h1><p>按课程与章节查找题目，支持关键词检索和自测。</p></div>
+    <div class="metrics" aria-label="题库统计">
+      <div><strong id="course-total">4</strong><span>门课程</span></div>
+      <div><strong id="item-total">1223</strong><span>题目与答案条目</span></div>
+    </div>
+  </section>
+  <section id="workspace" class="workspace" aria-label="检索工作区">
+    <aside class="sidebar">
+      <h2>课程</h2>
+      <nav id="courses" aria-label="选择课程"></nav>
+      <button id="mistake-filter" class="course-button mistake-button" type="button" aria-pressed="false"><span>错题本</span><span id="mistake-count">0</span></button>
+      <a id="source" class="source-link" target="_blank" rel="noopener">查看原始资料 <span aria-hidden="true">↗</span></a>
+    </aside>
+    <div class="content">
+      <section class="search-panel" aria-label="检索条件">
+        <div class="section-heading"><h2 id="course-title"></h2><button id="bookmark-filter" class="button" type="button" aria-pressed="false">我的收藏 <span id="saved-count"></span></button></div>
+        <p id="course-description" class="subtle"></p>
+        <form id="search-form" role="search">
+          <div class="search-field"><span class="magnifier" aria-hidden="true"></span><label class="sr-only" for="query">搜索关键词</label><input type="search" id="query" autocomplete="off" placeholder="输入关键词，多个关键词用空格分隔"><button id="clear-search" class="icon-button" type="button" aria-label="清空搜索" hidden>×</button><kbd aria-hidden="true">/</kbd></div>
+        </form>
+        <div class="filters"><div class="selects">
+          <label><span class="sr-only">按章节筛选</span><select id="section"></select></label>
+          <label><span class="sr-only">按题型筛选</span><select id="kind"></select></label>
+        </div><div class="actions">
+          <button id="reset" class="text-button" type="button" hidden>重置筛选</button>
+          <div class="mode-switch" aria-label="查看方式">
+            <button id="quick" class="button" type="button" aria-pressed="true">速查</button>
+            <button id="quiz" class="button" type="button" aria-pressed="false">自测</button>
+          </div>
+          <button id="random" class="button" type="button">随机一题</button>
+          <button id="launch-practice" class="button primary" type="button">组卷练习</button>
+        </div></div>
+      </section>
+      <div class="results-area">
+        <section class="result-panel" aria-label="检索结果">
+          <div class="result-head"><h2>检索结果</h2><span id="matches" aria-live="polite"></span></div>
+          <div id="results"></div>
+          <div id="pagination" class="pagination" hidden><button id="prev" type="button" class="button" aria-label="上一页">‹</button><span id="page"></span><button id="next" type="button" class="button" aria-label="下一页">›</button></div>
+        </section>
+        <section id="detail" class="detail" aria-label="题目详情" tabindex="-1"></section>
+      </div>
+    </div>
+  </section>
+  <section id="practice-run" class="practice-run detail" aria-label="组卷练习" hidden></section>
+  <dialog id="practice-dialog" aria-labelledby="practice-title">
+    <form method="dialog" id="practice-setup">
+      <div class="dialog-heading"><h2 id="practice-title">组卷练习</h2><button class="icon-button" value="cancel" formnovalidate aria-label="关闭">×</button></div>
+      <p id="practice-scope" class="subtle"></p>
+      <label>题目来源<select id="practice-pool"><option value="filtered">当前检索结果</option><option value="course">当前课程范围</option><option value="mistakes">错题本</option></select></label>
+      <label>抽题数量<input id="practice-count" type="number" inputmode="numeric" min="1" max="100" value="10" required></label>
+      <label>时间限制<select id="practice-time"><option value="0">不限时</option><option value="10">10 分钟</option><option value="20">20 分钟</option><option value="30">30 分钟</option><option value="60">60 分钟</option></select></label>
+      <p id="practice-available" class="subtle" aria-live="polite"></p>
+      <button class="button primary" id="practice-start" value="start">开始练习</button>
+    </form>
+  </dialog>
+  <p id="toast" class="toast" role="status" hidden></p>
+  <footer>课程复习资料 · 可通过原始资料核对答案</footer>
+  <noscript>请启用 JavaScript 以使用检索。</noscript>
+</main>
+</body>
+</html>
