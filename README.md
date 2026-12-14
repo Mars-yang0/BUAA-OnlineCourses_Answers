@@ -1,8 +1,8 @@
-<h1 align="center">北航研究生课程题库与参考答案</h1>
+<h1 align="center">北航课程题库与参考答案</h1>
 
 <p align="center">
-  北京航空航天大学（BUAA）研究生网课复习资料<br>
-  <strong>线上课程</strong>  &nbsp;·&nbsp; <strong>文档及参考答案</strong>  &nbsp;·&nbsp; <strong>在线题库检索</strong>
+  北京航空航天大学（BUAA）网课复习资料<br>
+  <strong>线上课程</strong>  &nbsp;·&nbsp; <strong>文档及答案</strong>  &nbsp;·&nbsp; <strong>在线题库检索</strong>
 </p>
 
 <h3 align="center">
@@ -38,11 +38,15 @@
 | `Esc` | 清空搜索框 |
 
 收藏和错题记录保存在当前浏览器中，不会跨设备同步。
-
 </details>
 
 ## 纠错与补充
 
-发现错误时，请点击题目下方的「反馈题目」，附上更正内容与依据。  
+发现错误时，请点击题目下方的「反馈题目」，附上更正内容与依据。<br>
 想补充资料或推荐新课程？欢迎 [提交 Issue](https://github.com/Mars-yang0/BUAA-OnlineCourses_Answers/issues)。
-更多课程持续更新ing....
+
+---
+
+<p align="center">
+  <i>更多课程资料持续更新中……</i>
+</p>
