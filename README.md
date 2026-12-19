@@ -17,8 +17,8 @@
 | 人工智能安全与伦理   | 276 条答案，按章节与题号编排                          |    [答案速查](https://mars-yang0.github.io/BUAA-OnlineCourses_Answers/?course=ai)     | [查看文档](./人工智能安全与伦理（网课）/) |
 | 工程伦理             | 303 题，含题干、选项与参考答案                        |  [在线查题](https://mars-yang0.github.io/BUAA-OnlineCourses_Answers/?course=ethics)   |      [查看文档](./工程伦理（网课）/)      |
 | 马克思主义与当代科技 | 14 份作业共 274 题，含配图题                          | [在线查题](https://mars-yang0.github.io/BUAA-OnlineCourses_Answers/?course=marx-tech) |    [查看文档](./马克思主义与当代科技/)    |
-| 矩阵理论与应用I      | 作业、ppt、教材、期末题、复习资料、（内含矩阵论真题） |                                           ❌                                           |                     ❌                     |
-| 数理统计             | 笔记、历年题、练习题                                  |                                           ❌                                           |                     ❌                     |
+| 矩阵理论与应用I      | 作业、ppt、教材、期末题、复习资料、（内含矩阵论真题） |                                           ❌                                           |                     [查看文档](./矩阵I/)                    |
+| 数理统计             | 笔记、历年题、练习题                                  |                                           ❌                                           |                     [查看文档](./数理统计/)                     |
 
 ## 使用指南
 
